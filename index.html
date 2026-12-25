@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover elegant sarees, suits, tops, handbags and jewellery at Jiya Fashion Hub.">
+<title>Jiya Fashion Hub | Elegance • Quality • Style</title>
+<style>
+:root{--ink:#24201d;--muted:#756d66;--gold:#b18a52;--cream:#fbf8f3;--line:#e9e1d7;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff}button,input,select{font:inherit}a{color:inherit;text-decoration:none}
+.topbar{background:#29231e;color:#fff;text-align:center;padding:9px;font:11px Arial;letter-spacing:1.7px}
+header{padding:20px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffF;backdrop-filter:blur(12px);z-index:10}
+.logo{font-size:25px;letter-spacing:2px;text-align:center}.logo small{display:block;font:9px Arial;letter-spacing:3px;color:var(--gold);margin-top:5px}
+nav{display:flex;gap:20px;flex-wrap:wrap;font:12px Arial;letter-spacing:.6px}nav a:hover,.gold{color:var(--gold)}
+.actions{display:flex;gap:12px;font:12px Arial}.iconbtn{border:0;background:none;cursor:pointer;font-size:18px}
+.hero{min-height:500px;background:linear-gradient(90deg,rgba(22,18,15,.65),rgba(22,18,15,.08)),url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white;padding:7%}
+.hero-copy{max-width:510px}.eyebrow{font:11px Arial;letter-spacing:3px;text-transform:uppercase;color:#e8d3b1}.hero h1{font-size:clamp(42px,6vw,76px);font-weight:400;line-height:1.02;margin:18px 0}.hero p{font:15px/1.8 Arial;max-width:440px;color:#f3eee8}
+.btn{display:inline-block;background:var(--gold);color:#fff;border:1px solid var(--gold);padding:14px 23px;font:11px Arial;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer}.btn.outline{background:transparent;border-color:#fff;margin-left:8px}.btn.dark{background:var(--ink);border-color:var(--ink)}
+.section{padding:68px 5%}.section-head{text-align:center;margin-bottom:32px}.section-head .eyebrow{color:var(--gold)}h2{font-size:36px;font-weight:400;margin:10px 0}.sub{font:13px/1.7 Arial;color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.category{height:270px;position:relative;overflow:hidden;background:#e8ded1}.category img{width:100%;height:100%;object-fit:cover;transition:.5s}.category:hover img{transform:scale(1.06)}.category span{position:absolute;bottom:0;left:0;right:0;padding:18px;color:white;background:linear-gradient(transparent,rgba(0,0,0,.65));font-size:22px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}.toolbar input,.toolbar select,.newsletter input{padding:12px;border:1px solid var(--line);background:white;min-width:180px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{position:relative}.product img{width:100%;height:290px;object-fit:cover;background:var(--cream)}.product h3{font-size:17px;font-weight:400;margin:12px 0 5px}.price{font:13px Arial;color:var(--muted)}.tag{font:10px Arial;letter-spacing:1px;color:var(--gold);text-transform:uppercase}.product button{margin-top:10px;padding:10px 12px;border:1px solid var(--line);background:#fff;cursor:pointer;font:10px Arial;letter-spacing:1px}.heart{position:absolute;right:12px;top:12px;background:#fff;border:0;border-radius:50%;width:34px;height:34px;cursor:pointer}
+.banner{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;align-items:center}.banner img{width:100%;height:390px;object-fit:cover}.banner-copy{padding:8%}.banner-copy h2{font-size:42px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.feature{border:1px solid var(--line);padding:23px;text-align:center}.feature b{display:block;font-size:17px;margin:10px}.feature p{font:12px/1.6 Arial;color:var(--muted)}
+.newsletter{background:#2b2520;color:#fff;text-align:center;padding:58px 20px}.newsletter p{font:13px Arial;color:#d5ccc2}.newsletter form{display:flex;max-width:480px;margin:22px auto;gap:8px}.newsletter input{flex:1;min-width:0}
+footer{background:#211d19;color:#eee;padding:48px 5% 20px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:25px}.footgrid p,.footgrid a{font:12px/2 Arial;color:#c8beb4;display:block}.footgrid h4{font-size:15px;font-weight:400;color:#d9b985}.copyright{border-top:1px solid #51473d;margin-top:30px;padding-top:18px;font:10px Arial;color:#b9ada1}
+.cartpanel{position:fixed;right:-420px;top:0;width:min(390px,100%);height:100vh;background:#fff;z-index:30;box-shadow:-5px 0 25px #0002;padding:25px;transition:.3s;overflow:auto}.cartpanel.open{right:0}.carthead{display:flex;justify-content:space-between;align-items:center}.cartline{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:14px 0;font:13px Arial}.notice{font:12px/1.6 Arial;color:var(--muted);background:var(--cream);padding:13px;margin:15px 0}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#168c50;color:#fff;border-radius:30px;padding:14px 18px;font:12px Arial;z-index:15;box-shadow:0 4px 15px #0002}
+@media(max-width:900px){nav{display:none}.categories{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){header{padding:15px 4%}.logo{font-size:19px}.hero{min-height:440px}.categories{grid-template-columns:repeat(2,1fr)}.category{height:220px}.section{padding:48px 4%}.products{gap:12px}.product img{height:220px}.banner{grid-template-columns:1fr}.banner img{height:260px}.features{grid-template-columns:1fr 1fr}.footgrid{grid-template-columns:1fr 1fr}.actions{gap:5px}.hero .btn{padding:12px 14px}.newsletter form{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="topbar">COMPLIMENTARY SHIPPING ON SELECT ORDERS · INTERNATIONAL ENQUIRIES WELCOME</div>
+<header>
+ <a class="logo" href="#">JIYA FASHION HUB<small>ELEGANCE · QUALITY · STYLE</small></a>
+ <nav><a href="#home">HOME</a><a href="#collections">COLLECTIONS</a><a href="#shop">SHOP</a><a href="#story">OUR STORY</a><a href="#contact">CONTACT</a></nav>
+ <div class="actions"><button class="iconbtn" onclick="document.getElementById('search').focus()" aria-label="Search">⌕</button><button class="iconbtn" onclick="toggleCart()" aria-label="Cart">Bag (<span id="cartcount">0</span>)</button></div>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-copy"><div class="eyebrow">A thoughtful expression of style</div><h1>Style that<br>feels like you.</h1><p>Discover thoughtfully selected fashion — from timeless ethnic wear to statement accessories — curated for every occasion.</p><a class="btn" href="#shop">Shop the collection</a><a class="btn outline" href="#story">Our story</a></div></section>
+<section class="section" id="collections"><div class="section-head"><div class="eyebrow">Explore our world</div><h2>Shop by Collection</h2><p class="sub">Find the pieces that make every moment special.</p></div>
+<div class="categories">
+<a class="category" href="#shop" onclick="setCategory('Sarees')"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80" alt="Saree collection"><span>Sarees</span></a>
+<a class="category" href="#shop" onclick="setCategory('Suits')"><img src="https://images.unsplash.com/photo-1583391733956-6c78276477e9?auto=format&fit=crop&w=600&q=80" alt="Suit collection"><span>Suits</span></a>
+<a class="category" href="#shop" onclick="setCategory('Tops')"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Tops collection"><span>Tops</span></a>
+<a class="category" href="#shop" onclick="setCategory('Handbags')"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="Handbag collection"><span>Handbags</span></a>
+<a class="category" href="#shop" onclick="setCategory('Jewellery')"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80" alt="Jewellery collection"><span>Jewellery</span></a>
+</div></section>
+<section class="section" id="shop"><div class="section-head"><div class="eyebrow">The edit</div><h2>Discover the Collection</h2><p class="sub">Replace these sample products with your own products, prices and photographs.</p></div>
+<div class="toolbar"><input id="search" placeholder="Search products..." oninput="renderProducts()"><select id="filter" onchange="renderProducts()"><option value="All">All collections</option><option>Sarees</option><option>Suits</option><option>Tops</option><option>Handbags</option><option>Jewellery</option></select><select id="sort" onchange="renderProducts()"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+<div class="products" id="products"></div></section>
+<section class="banner" id="story"><img src="https://images.unsplash.com/photo-1603217192097-13c306522271?auto=format&fit=crop&w=1000&q=85" alt="Fashion editorial"><div class="banner-copy"><div class="eyebrow">The Jiya story</div><h2>Made for your moments.</h2><p class="sub">Jiya Fashion Hub celebrates personal style through elegant clothing and accessories. Our ambition is to bring beautiful, thoughtfully chosen fashion to customers in India and around the world.</p><a class="btn dark" href="#contact">Connect with us</a></div></section>
+<section class="section"><div class="section-head"><div class="eyebrow">The Jiya promise</div><h2>A better way to shop</h2></div><div class="features">
+<div class="feature">✧<b>Curated Style</b><p>Collections selected with care.</p></div><div class="feature">◇<b>Quality Focus</b><p>Product details and quality checks matter.</p></div><div class="feature">◎<b>Order Support</b><p>Help before and after your purchase.</p></div><div class="feature">✈<b>Global Enquiries</b><p>Contact us for international delivery options.</p></div>
+</div></section>
+<section class="newsletter"><div class="eyebrow">Stay in style</div><h2>Join the Jiya list</h2><p>Get updates about new collections and special offers.</p><form onsubmit="newsletter(event)"><input type="email" id="newsEmail" placeholder="Your email address" required><button class="btn">Subscribe</button></form><small id="newsMsg" style="font:11px Arial"></small></section>
+</main>
+<footer id="contact"><div class="footgrid">
+<div><div class="logo">JIYA FASHION HUB<small>ELEGANCE · QUALITY · STYLE</small></div><p>Thoughtful fashion for every moment. Based in India; international orders subject to shipping availability and confirmation.</p></div>
+<div><h4>Shop</h4><a href="#shop">Sarees</a><a href="#shop">Suits</a><a href="#shop">Tops</a><a href="#shop">Handbags</a><a href="#shop">Jewellery</a></div>
+<div><h4>Customer Care</h4><a href="#policies">Shipping Policy</a><a href="#policies">Returns & Exchanges</a><a href="#policies">Privacy Policy</a><a href="#policies">Terms & Conditions</a><a href="#policies">FAQs</a></div>
+<div><h4>Contact</h4><p>WhatsApp: ADD YOUR BUSINESS NUMBER</p><p>Email: ADD YOUR BUSINESS EMAIL</p><p>Business hours: Add your hours</p><p><a href="#" onclick="alert('Add your Instagram profile URL before launch.')">Instagram</a></p></div>
+</div><div class="copyright">© <span id="year"></span> Jiya Fashion Hub. All rights reserved. · Prices shown in INR sample values.</div></footer>
+<section id="policies" class="section" style="background:var(--cream)"><div class="section-head"><div class="eyebrow">Before you launch</div><h2>Store policies to complete</h2><p class="sub">Add your final shipping timelines, return eligibility, privacy terms, taxes, business address and contact details before accepting live orders.</p></div></section>
+<div class="cartpanel" id="cart"><div class="carthead"><h2>Your Bag</h2><button class="iconbtn" onclick="toggleCart()">✕</button></div><div id="cartitems"></div><div class="notice">Demo cart only. Checkout and payment are not connected yet. Add your verified payment provider before launch.</div><button class="btn dark" style="width:100%" onclick="checkout()">Send order enquiry</button></div>
+<a class="whatsapp" href="#" onclick="whatsappOrder(event)">WhatsApp us</a>
+<script>
+const products=[
+{id:1,name:"Classic Heritage Saree",cat:"Sarees",price:2499,img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80",tag:"New arrival"},
+{id:2,name:"Elegant Occasion Suit",cat:"Suits",price:3199,img:"https://images.unsplash.com/photo-1583391733956-6c78276477e9?auto=format&fit=crop&w=700&q=80",tag:"Bestseller"},
+{id:3,name:"Everyday Edit Top",cat:"Tops",price:999,img:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80",tag:"Easy style"},
+{id:4,name:"The Signature Handbag",cat:"Handbags",price:1899,img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80",tag:"Featured"},
+{id:5,name:"Statement Jewellery Set",cat:"Jewellery",price:1299,img:"https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=80",tag:"New arrival"},
+{id:6,name:"Festive Draped Saree",cat:"Sarees",price:3999,img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80",tag:"Occasion wear"},
+{id:7,name:"Modern Co-ord Top",cat:"Tops",price:1499,img:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80",tag:"Trending"},
+{id:8,name:"Everyday Sling Bag",cat:"Handbags",price:1599,img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80",tag:"Bestseller"}
+];
+let cart=[];
+function renderProducts(){let q=document.getElementById('search').value.toLowerCase(),cat=document.getElementById('filter').value,sort=document.getElementById('sort').value;let arr=products.filter(p=>(cat==='All'||p.cat===cat)&&(p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)));if(sort==='low')arr.sort((a,b)=>a.price-b.price);if(sort==='high')arr.sort((a,b)=>b.price-a.price);document.getElementById('products').innerHTML=arr.map(p=>`<article class="product"><button class="heart" onclick="alert('Wishlist demo: customer login/storage is not connected yet.')">♡</button><img src="${p.img}" alt="${p.name}"><div class="tag">${p.tag}</div><h3>${p.name}</h3><div class="price">₹${p.price.toLocaleString('en-IN')} · Sample price</div><button onclick="addCart(${p.id})">ADD TO BAG</button></article>`).join('')||'<p>No products found.</p>'}
+function setCategory(c){document.getElementById('filter').value=c;renderProducts()}
+function addCart(id){let p=products.find(x=>x.id===id);cart.push(p);document.getElementById('cartcount').textContent=cart.length;renderCart();toggleCart(true)}
+function renderCart(){document.getElementById('cartitems').innerHTML=cart.length?cart.map((p,i)=>`<div class="cartline"><span>${p.name}</span><span>₹${p.price.toLocaleString('en-IN')} <button onclick="removeItem(${i})">×</button></span></div>`).join(''):'<p>Your bag is empty.</p>'; }
+function removeItem(i){cart.splice(i,1);document.getElementById('cartcount').textContent=cart.length;renderCart()}
+function toggleCart(force){document.getElementById('cart').classList.toggle('open',force===true?true:force===false?false:undefined)}
+function checkout(){alert('Demo only. Add your real WhatsApp number, business email, order form and payment gateway before accepting orders.')}
+function whatsappOrder(e){e.preventDefault();alert('Add your WhatsApp Business number in the website settings before launch.')}
+function newsletter(e){e.preventDefault();document.getElementById('newsMsg').textContent='Demo form only. Connect an email marketing service to collect subscribers.'}
+document.getElementById('year').textContent=new Date().getFullYear();renderProducts();renderCart();
+</script>
+</body></html>
